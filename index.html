@@ -1,137 +1,83 @@
-
 <!DOCTYPE html>
 <!-- Adapted from the W3Schools Linktree website tutorial -->
 <html lang="en">
-
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-
   <title>Mason Boggs | Personal Website</title>
-
-  <!-- Existing stylesheet -->
   <link rel="stylesheet" href="css/style.css">
-
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" href="favicon.ico" sizes="any">
   <!-- Google Fonts: Lora -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
-
 <body class="main-text-color">
   <div class="container">
-
     <!-- PROFILE IMAGE -->
     <div class="image-container">
-      <img
-        src="images/The wolfhounds and I.png"
-        alt="Picture of me, circa 2026">
+      <img src="images/The wolfhounds and I.png" alt="Picture of me, circa 2026">
     </div>
-
     <!-- INTRODUCTION -->
     <div class="intro">
       I'm <span class="name"><strong>Mason Boggs</strong></span>,
-      a college student with too many interests. 
+      a college student with probably too many interests.
     </div>
-
     <!-- MY WORK -->
     <div class="section-header">
       <h1>My Work</h1>
     </div>
-
     <div class="links-container">
-
       <!-- BLOG POST -->
-      <div class="button toggle">Blog Post</div>
-      <div class="slidedown">
+      <button type="button" class="button toggle" aria-expanded="false" aria-controls="blog-content"><i class="fab fa-medium" aria-hidden="true"></i> Blog Post</button>
+      <div class="slidedown" id="blog-content" hidden>
         <div class="description">
           <h2>Do Humans Dream of Reading Still?</h2>
-          <p>
-           Are we missing out on anything if a machine does all of our reading for us? 
-          </p>
-          <a href="https://medium.com/@mwboggs3/do-humans-dream-of-reading-still-d7fa278c2989"
-             class="external-link"
-             target="_blank"
-             rel="noopener noreferrer">Read My Post</a>
+          <p>Are we missing out on something important if a machine does all of our reading for us? If you're a sci-fi fan, this post is for you. If you're human, this post is definitely for you.</p>
+          <a href="https://medium.com/@mwboggs3/do-humans-dream-of-reading-still-d7fa278c2989" class="external-link" target="_blank" rel="noopener noreferrer">Read My Post</a>
         </div>
       </div>
-
       <!-- PODCAST -->
-      <div class="button toggle">Podcast</div>
-      <div class="slidedown">
+      <button type="button" class="button toggle" aria-expanded="false" aria-controls="podcast-content"><i class="fab fa-soundcloud" aria-hidden="true"></i> Podcast</button>
+      <div class="slidedown" id="podcast-content" hidden>
         <div class="description">
-          <h2>PODCAST TITLE HERE</h2>
-          <p>
-            An audio project concerned with how using LLM's effects comprehension and appreciation 
-            of written media. 
-          </p>
-          <a href="PODCAST LINK HERE"
-             class="external-link"
-             target="_blank"
-             rel="noopener noreferrer">Listen Here</a>
+          <h2>"Seeing" by Annie Dillard: AI vs Human Analysis</h2>
+          <p>An audio project exploring how using LLMs affects our comprehension and appreciation of written media, and why that should matter to you.</p>
+          <iframe class="soundcloud-player" title="Seeing by Annie Dillard: AI vs Human Analysis" width="100%" height="166" allow="autoplay" loading="lazy" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fowen-miller-373556144%2Fseeing-by-annie-dillard-ai-vs&amp;color=%2327473d&amp;auto_play=false&amp;visual=false"></iframe>
+          <a href="https://soundcloud.com/owen-miller-373556144/seeing-by-annie-dillard-ai-vs" class="external-link" target="_blank" rel="noopener noreferrer">Listen Here</a>
         </div>
       </div>
-
       <!-- VIDEO -->
-      <div class="button toggle">Video Project</div>
-      <div class="slidedown">
+      <button type="button" class="button toggle" aria-expanded="false" aria-controls="video-content"><i class="fab fa-youtube" aria-hidden="true"></i> Video Project</button>
+      <div class="slidedown" id="video-content" hidden>
         <div class="description">
-          <h2>VIDEO TITLE HERE</h2>
-          <p>
-            A step-by-step exploration of vivarium making as a hobby!
-          </p>
-          <a href="VIDEO LINK HERE"
-             class="external-link"
-             target="_blank"
-             rel="noopener noreferrer">Watch My Video</a>
+          <h2>The Why and How of Building A Vivarium</h2>
+          <p>Looking for a hobby that does more than just pass the time? Take a look at this quick, step-by-step exploration of vivarium making!</p>
+          <div class="embed-container">
+            <iframe src="https://www.youtube.com/embed/VhqqCUH2O3E" title="The Why and How of Building a Vivarium" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <a href="https://youtu.be/VhqqCUH2O3E" class="external-link" target="_blank" rel="noopener noreferrer">Watch My Video</a>
         </div>
       </div>
-
     </div>
-
     <!-- ABOUT ME -->
     <div class="section-header">
       <h1>About Me</h1>
     </div>
-
     <div class="description">
-      <p>
-        My name is Mason Boggs, I'm a college student interested in the
-        connections between literature, psychology, and philosophy.
-        I enjoy creative projects that offer new ways of
-        looking at familiar ideas.
-      </p>
-      <p>
-        Outside of these projects, I'm always interested to explore new ways of creative expression, 
-        but I'm also into coffee, horticulture, and anything outdoors! I'm currently looking to get more into backpacking. 
-      </p>
+      <p>My name is Mason Boggs, and I'm a college student interested in the overlap between literature, psychology, and philosophy. I enjoy creative projects that offer new ways of looking at familiar ideas.</p>
+      <p>Outside of these projects, I'm always interested in exploring new ways of creative expression, but I'm also into coffee, horticulture, and anything outdoors! I'm currently looking to get more into backpacking and guitar.</p>
     </div>
-
     <!-- EXTERNAL RESOURCES -->
     <div class="links-container">
-
-      <a href="https://www.linkedin.com/in/mason-boggs-31bb9122b/"
-         class="button"
-         target="_blank"
-         rel="noopener noreferrer">LinkedIn</a>
-
+      <a href="https://www.linkedin.com/in/mason-boggs-31bb9122b/" class="button" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
     </div>
-
   </div>
-
   <!-- FOOTER -->
   <div class="footer">
-    <p>
-      © Mason Boggs, 2026.
-      Based on a design by
-      <a href="https://www.w3schools.com/howto/howto_website_create_linktree.asp"
-         target="_blank"
-         rel="noopener noreferrer">W3Schools</a>.
-    </p>
+    <p>© Mason Boggs, 2026. Based on a design by <a href="https://www.w3schools.com/howto/howto_website_create_linktree.asp" target="_blank" rel="noopener noreferrer">W3Schools</a>.</p>
   </div>
-
-  <!-- EXISTING JAVASCRIPT -->
   <script src="js/slider.js"></script>
-
 </body>
 </html>
